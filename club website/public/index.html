@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Clubs Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+   
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#"> <img src="img/logo.png" class="logo"></a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+         <li class="dropdown">
+    <a href="#">Clubs <i class="fas fa-chevron-down"></i></a>
+    <ul class="dropdown-menu">
+        <li><a href="technical.html" target="_blank">Technical Club</a></li>
+        <li><a href="sports.html" target="_blank">Sports Club</a></li>
+        <li><a href="hobby.html" target="_blank">Hobby Club</a></li>
+        <li><a href="cultural.html" target="_blank">Cultural Club</a></li>
+    </ul>
+</li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="login-btn"><a href="#login">Login</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <!-- Live Updates Ticker -->
+    <div class="ticker-container">
+        <div class="ticker-label">Live Updates:</div>
+        <div class="ticker-content">
+            <span>Technical Club workshop on AI this Friday • Sports Club tournament registration open • Cultural Club
+                auditions next Monday • Hobby Club photography contest results announced</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Our CBIT College Clubs</h1>
+            <p>Explore, Engage, Excel - Join our vibrant community of clubs and activities</p>
+            <div class="hero-buttons">
+                <a href="#clubs" class="btn">Explore Clubs</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSf3QaSQKx0TO1iQGvHLm1-HAIiUsPGM8xJwdNiVNIpJDKCeuw/viewform?usp=dialog**"
+                    target="_blank" class="btn btn-primary">
+                    <i class="fas fa-edit"></i> Register Now
+                </a>
+               
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="img/hack.jpg" alt="College students participating in club activities">
+        </div>
+    </section>
+
+    <!-- College Info Section -->
+    <section class="college-info">
+        <div class="info-card">
+            <i class="fas fa-university"></i>
+            <h3>About Our College</h3>
+            <p>Founded in 2009, our college has been a pioneer in holistic education with state-of-the-art facilities.
+            </p>
+        </div>
+        <div class="info-card">
+            <i class="fas fa-users"></i>
+            <h3>Student Community</h3>
+            <p>2000+ students from diverse backgrounds creating a vibrant campus life.</p>
+        </div>
+        <div class="info-card">
+            <i class="fas fa-trophy"></i>
+            <h3>Achievements</h3>
+            <p>Ranked among top 50 colleges nationally with excellent placement records.</p>
+        </div>
+    </section>
+
+    <!-- Clubs Overview Section -->
+    <section id="clubs" class="clubs-overview">
+        <h2>Our Clubs</h2>
+        <p class="section-subtitle">Join any of our four vibrant clubs to enhance your skills and meet like-minded
+            people</p>
+
+        <div class="clubs-grid">
+            <div class="club-card" id="technical-card">
+                <div class="club-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Technical Club</h3>
+                <p>Explore the world of technology with workshops, hackathons, and tech talks.</p>
+                <a href="technical.html" class="club-link">Learn More →</a>
+            </div>
+
+            <div class="club-card" id="sports-card">
+                <div class="club-icon">
+                    <i class="fas fa-running"></i>
+                </div>
+                <h3>Sports Club</h3>
+                <p>Stay active and competitive with various sports activities and tournaments.</p>
+                <a href="sports.html" class="club-link">Learn More →</a>
+            </div>
+
+            <div class="club-card" id="hobby-card">
+                <div class="club-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3>Hobby Club</h3>
+                <p>Develop your passions with photography, arts, music and more.</p>
+                <a href="hobby.html" class="club-link">Learn More →</a>
+            </div>
+
+            <div class="club-card" id="cultural-card">
+                <div class="club-icon">
+                    <i class="fas fa-theater-masks"></i>
+                </div>
+                <h3>Cultural Club</h3>
+                <p>Celebrate diversity through dance, drama, music and cultural events.</p>
+                <a href="cultural.html" class="club-link">Learn More →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coordinators Section -->
+    <section class="coordinators">
+        <h2>Club Coordinators</h2>
+        <p class="section-subtitle">Meet our dedicated faculty and student coordinators</p>
+
+        <div class="coordinators-slider">
+            <div class="coordinator-card">
+                <img src="img/user-male-icon.png" alt="Coordinator">
+                <h4>Yashas D</h4>
+                <p>Technical Club Faculty Coordinator</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="coordinator-card">
+                <img src="img/user-female-icon.png" alt="Coordinator">
+                <h4>Harshitha BL</h4>
+                <p>Technical Club Student Coordinator</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="coordinator-card">
+                <img src="img/user-female-icon.png" alt="Coordinator">
+                <h4>Harini</h4>
+                <p>Technical Club Student Coordinator</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="coordinator-card">
+                <img src="img/user-female-icon.png" alt="Coordinator">
+                <h4>Keerthi S</h4>
+                <p>Sports Club Faculty Coordinator</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <!-- More coordinator cards -->
+        </div>
+    </section>
+
+    <!-- Student Reviews Section -->
+    <section class="reviews">
+        <h2>Student Experiences</h2>
+        <p class="section-subtitle">What our students say about club activities</p>
+
+        <div class="review-container">
+            <div class="review-card">
+                <div class="review-content">
+                    <p>"The Technical Club helped me develop skills that got me an internship at a top tech company!"
+                    </p> 
+                </div>
+                <div class="review-author">
+                    <img src="img/pooja.jpg" alt="Student">
+                    <div>
+                        <h5>Pooja PMT</h5>
+                        <p>Computer Science, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-content">
+                    <p>"Cultural Club gave me the confidence to perform on stage and make lifelong friends."</p>
+                </div>
+                <div class="review-author">
+                    <img src="img/mok.jpg" alt="Student">
+                    <div>
+                        <h5>Mokshitha KS</h5>
+                        <p>Electrical Engineering, 2025</p>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-content">
+                    <p>"Sports Club taught me teamwork, discipline, and how to push my limits."</p>
+                </div>
+                <div class="review-author">
+                    <img src="img/pri.jpg" alt="Student">
+                    <div>
+                        <h5>Priyanka CS</h5>
+                        <p>Electrical Engineering, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-content">
+                    <p>"Through Hobby Club, I discovered my passion for photography that's now my side business."</p>
+                </div>
+                <div class="review-author">
+                    <img src="img/meg.jpg" alt="Student">
+                    <div>
+                        <h5>Meghana S</h5>
+                        <p>Civil Engineering, 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <h2>Gallery</h2>
+        <p class="section-subtitle">Moments from our club activities</p>
+
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="img/hack.jpg" alt="Club Activity">
+                <div class="gallery-overlay">
+                    <p>Technical Workshop</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/sports.jpg" alt="Club Activity">
+                <div class="gallery-overlay">
+                    <p>Sports Tournament</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/dance.jpg" alt="Club Activity">
+                <div class="gallery-overlay">
+                    <p>Cultural Performance</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/art.jpg" alt="Club Activity">
+                <div class="gallery-overlay">
+                    <p>Art Exhibition</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/tech.jpg" alt="Club Activity">
+                <div class="gallery-overlay">
+                    <p>Hackathon</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/da1.jpg" alt="Club Activity">
+                <div class="gallery-overlay">
+                    <p>Dance Competition</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="advantages">
+        <h2>Why Join Our Clubs?</h2>
+        <div class="advantages-container">
+            <div class="advantage-card">
+                <i class="fas fa-brain"></i>
+                <h3>Skill Development</h3>
+                <p>Enhance both technical and soft skills through hands-on activities.</p>
+            </div>
+            <div class="advantage-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Networking</h3>
+                <p>Connect with peers, seniors, and industry professionals.</p>
+            </div>
+            <div class="advantage-card">
+                <i class="fas fa-award"></i>
+                <h3>Resume Building</h3>
+                <p>Gain experiences that make your profile stand out.</p>
+            </div>
+            <div class="advantage-card">
+                <i class="fas fa-smile"></i>
+                <h3>Stress Relief</h3>
+                <p>Balance academics with creative and physical activities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results">
+        <h2>Club Results & Leaderboard</h2>
+
+        <div class="results-tabs">
+            <button class="tab-btn active" data-tab="student-leaderboard">Student Leaderboard</button>
+            <button class="tab-btn" data-tab="department-leaderboard">Department Leaderboard</button>
+            <button class="tab-btn" data-tab="event-results">Event Results</button>
+        </div>
+
+        <div class="tab-content active" id="student-leaderboard">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Student Name</th>
+                        <th>Department</th>
+                        <th>Points</th>
+                        <th>Club</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Pooja PMT</td>
+                        <td>Computer Science</td>
+                        <td>450</td>
+                        <td>Technical</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Priyanka CS</td>
+                        <td>Electronics</td>
+                        <td>430</td>
+                        <td>Cultural</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Mokshitha KS</td>
+                        <td>Mechanical</td>
+                        <td>410</td>
+                        <td>Sports</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Meghana S</td>
+                        <td>Mechanical</td>
+                        <td>390</td>
+                        <td>Sports</td>
+                    </tr>
+                    <!-- More rows -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="tab-content" id="department-leaderboard">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Department</th>
+                        <th>Total Points</th>
+                        <th>Leading Club</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Computer Science</td>
+                        <td>1250</td>
+                        <td>Technical</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Electronics</td>
+                        <td>1100</td>
+                        <td>Cultural</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Mechanical</td>
+                        <td>980</td>
+                        <td>Sports</td>
+                    </tr>
+                    <!-- More rows -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="tab-content" id="event-results">
+            <div class="event-result-card">
+                <h4>Annual Hackathon 2023</h4>
+                <p>1st Place: Team CodeCrafters (CS Department)</p>
+                <p>2nd Place: Team ByteForce (IT Department)</p>
+                <p>3rd Place: Team Debuggers (ECE Department)</p>
+            </div>
+            <div class="event-result-card">
+                <h4>Inter-College Sports Tournament</h4>
+                <p>Basketball: Winners - College Team A</p>
+                <p>Cricket: Winners - College Team B</p>
+                <p>Athletics: Best Performer - Rahul Verma</p>
+            </div>
+            <!-- More event results -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Srinivaspura Main Road,
+                
+                Thoradevandahalli . Kolar - 563101</p>
+                <p><i class="fas fa-phone"></i> Ph: 9945995599 / 9900269745</p>
+                <p><i class="fas fa-envelope"></i> Email: principal@cbitkolar.edu.in</p>
+
+                <div class="club-contacts">
+                    <h4>Club Specific Contacts</h4>
+                    <ul>
+                        <li><strong>Technical Club:</strong> techclub@college.edu</li>
+                        <li><strong>Sports Club:</strong> sportsclub@college.edu</li>
+                        <li><strong>Hobby Club:</strong> hobbyclub@college.edu</li>
+                        <li><strong>Cultural Club:</strong> culturalclub@college.edu</li>
+                    </ul>
+                </div>
+
+                <div class="social-media">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="subject" required>
+                            <option value="" disabled selected>Select Subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="technical">Technical Club</option>
+                            <option value="sports">Sports Club</option>
+                            <option value="hobby">Hobby Club</option>
+                            <option value="cultural">Cultural Club</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Login to Clubs Portal</h2>
+            <div class="login-tabs">
+                <button class="login-tab-btn active" data-login="student">Student Login</button>
+                <button class="login-tab-btn" data-login="staff">Staff Login</button>
+                <button class="login-tab-btn" data-login="admin">Admin Login</button>
+            </div>
+
+            <form id="studentLoginForm" class="login-form active">
+                <div class="form-group">
+                    <input type="text" placeholder="Student ID" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn">Login</button>
+                <p class="login-help">Forgot password? <a href="#">Click here</a></p>
+            </form>
+
+            <form id="staffLoginForm" class="login-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Staff ID" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn">Login</button>
+                <p class="login-help">Forgot password? <a href="#">Click here</a></p>
+            </form>
+
+            <form id="adminLoginForm" class="login-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Admin ID" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn">Login</button>
+                <p class="login-help">Contact super admin for password reset</p>
+            </form>
+            
+            <div class="registration-cta">
+                <h3>Ready to join?</h3>
+                <p>Fill out our quick registration form to become a member!</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSf3QaSQKx0TO1iQGvHLm1-HAIiUsPGM8xJwdNiVNIpJDKCeuw/viewform?usp=dialog**" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-edit"></i> Register Now
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#clubs">Clubs</a></li>
+                    <li><a href="#results">Results</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#login">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Clubs</h4>
+                <ul>
+                    <li><a href="#technical">Technical Club</a></li>
+                    <li><a href="#sports">Sports Club</a></li>
+                    <li><a href="#hobby">Hobby Club</a></li>
+                    <li><a href="#cultural">Cultural Club</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Event Calendar</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Club Registration</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get updates on club activities</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+    <!-- In the footer section, replace the current footer-bottom div with this: -->
+<div class="footer-bottom">
+    <div class="creator-info">
+        <p>Website created by <strong>POOJA PMT</strong></p>
+        <p>Copyright&copy; 2025 College Clubs Portal. All Rights Reserved. Powered by Hackops.</p>
+        <div class="creator-social">
+            <a href="https://www.linkedin.com/" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/pooja.pmt" target="_blank" class="social-icon"><i
+                    class="fab fa-instagram"></i></a>
+            <a href="https://github.com/pooja-pmt" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+            <a href="mailto:youremail@example.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+        </div>
+    </div>
+ 
+       
+        
+    </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- AI Chatbot Widget -->
+    <div id="chatbot-container" class="chatbot-container">
+        <div class="chatbot-header">
+            <h4>CBIT Club Assistant</h4>
+            <button id="chatbot-close" class="chatbot-close-btn">&times;</button>
+        </div>
+        <div id="chatbot-messages" class="chatbot-messages"></div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbot-input-field" placeholder="Ask me about clubs, events...">
+            <button id="chatbot-send" class="chatbot-send-btn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button id="chatbot-toggle" class="chatbot-toggle-btn">
+        <i class="fas fa-robot"></i>
+    </button>
+</body>
+
+</html>

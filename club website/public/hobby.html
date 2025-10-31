@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Same head content as technical.html -->
+    <title>Hobby Club - CBIT</title>
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', 'Segoe UI', sans-serif;
+        }
+    
+        body {
+            background-color: #f8f9fa;
+            color: #495057;
+            line-height: 1.7;
+        }
+    
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+    
+        /* Header Styles */
+        .club-header {
+            text-align: center;
+            padding: 50px 0;
+            background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
+            color: white;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 20px rgba(108, 92, 231, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+    
+        .club-header::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="none" width="100" height="100"/><path fill="rgba(255,255,255,0.1)" d="M30,10L50,30L70,10L90,30L70,50L90,70L70,90L50,70L30,90L10,70L30,50L10,30L30,10Z"/></svg>');
+            opacity: 0.2;
+        }
+    
+        .club-header h1 {
+            font-size: 3.2rem;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+    
+        .club-header p {
+            font-size: 1.4rem;
+            font-weight: 300;
+            position: relative;
+            z-index: 1;
+            letter-spacing: 0.5px;
+        }
+    
+        /* Club Content Layout */
+        .club-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+    
+        .club-info {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-top: 6px solid #6c5ce7;
+        }
+    
+        .club-events {
+            flex: 1;
+            min-width: 300px;
+        }
+    
+        /* Section Headings */
+        h2 {
+            color: #6c5ce7;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px dotted #a29bfe;
+            font-size: 2rem;
+            font-weight: 600;
+            position: relative;
+        }
+    
+        h2::after {
+            content: "✧";
+            position: absolute;
+            right: 0;
+            color: #a29bfe;
+        }
+    
+        /* List Styles */
+        ul {
+            margin-left: 10px;
+            margin-bottom: 30px;
+            list-style-type: none;
+        }
+    
+        li {
+            margin-bottom: 15px;
+            padding-left: 35px;
+            position: relative;
+            font-size: 1.05rem;
+        }
+    
+        li::before {
+            content: "🖌️";
+            position: absolute;
+            left: 0;
+            top: -2px;
+            font-size: 1.2rem;
+        }
+    
+        li:nth-child(2)::before {
+            content: "🎨";
+        }
+    
+        li:nth-child(3)::before {
+            content: "🎵";
+        }
+    
+        li:nth-child(4)::before {
+            content: "✍️";
+        }
+    
+        li:nth-child(5)::before {
+            content: "🧵";
+        }
+    
+        /* Event Styles */
+        .event-list {
+            margin-bottom: 40px;
+        }
+    
+        .event-item {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-left: 6px solid #a29bfe;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+    
+        .event-item:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 30px rgba(108, 92, 231, 0.15);
+        }
+    
+        .event-item::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(108, 92, 231, 0.03) 0%, rgba(162, 155, 254, 0.03) 100%);
+            z-index: 0;
+        }
+    
+        .event-item h3 {
+            color: #6c5ce7;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            position: relative;
+        }
+    
+        .event-item p {
+            margin-bottom: 10px;
+            color: #6c757d;
+            position: relative;
+        }
+    
+        .event-item strong {
+            color: #6c5ce7;
+            font-weight: 600;
+        }
+    
+        /* Gallery Styles */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+    
+        .gallery img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            filter: saturate(0.9);
+        }
+    
+        .gallery img:hover {
+            transform: scale(1.08) rotate(2deg);
+            box-shadow: 0 15px 30px rgba(108, 92, 231, 0.3);
+            filter: saturate(1.1);
+            z-index: 2;
+        }
+    
+        /* Faculty Coordinator */
+        .club-info p {
+            background: #f3f1ff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #6c5ce7;
+            font-size: 1.05rem;
+        }
+    
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            .club-header h1 {
+                font-size: 2.5rem;
+            }
+    
+            .club-header p {
+                font-size: 1.2rem;
+            }
+    
+            h2 {
+                font-size: 1.7rem;
+            }
+        }
+    
+        @media (max-width: 768px) {
+            .club-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+    
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+        }
+    
+        @media (max-width: 480px) {
+            .club-header {
+                padding: 30px 15px;
+                border-radius: 8px;
+            }
+    
+            .club-header h1 {
+                font-size: 2rem;
+            }
+    
+            .club-header p {
+                font-size: 1.1rem;
+            }
+    
+            h2 {
+                font-size: 1.5rem;
+            }
+    
+            .event-item {
+                padding: 20px;
+            }
+    
+            li {
+                padding-left: 30px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+    <!-- Same styles as technical.html -->
+</head>
+
+<body>
+    <!-- Same header and navigation as technical.html -->
+
+    <div class="container">
+        <div class="club-header">
+            <h1>Hobby Club</h1>
+            <p>Explore. Create. Enjoy.</p>
+        </div>
+
+        <div class="club-content">
+            <div class="club-info">
+                <h2>About Us</h2>
+                <p>The Hobby Club provides a creative outlet for students beyond academics. We organize workshops and
+                    exhibitions for photography, painting, music, and other creative pursuits.</p>
+
+                <h2>Activities</h2>
+                <ul>
+                    <li>Photography workshops and photo walks</li>
+                    <li>Art and painting exhibitions</li>
+                    <li>Music and instrumental classes</li>
+                    <li>Creative writing sessions</li>
+                    <li>Craft and DIY workshops</li>
+                </ul>
+
+                <h2>Faculty Coordinator</h2>
+                <p>Ms. Priya Sharma<br>
+                    Department of Humanities<br>
+                    Email: priya.sharma@cbit.ac.in</p>
+            </div>
+
+            <div class="club-events">
+                <h2>Upcoming Events</h2>
+                <div class="event-list">
+                    <div class="event-item">
+                        <h3>Photography Exhibition</h3>
+                        <p><strong>Date:</strong> November 5-7, 2025</p>
+                        <p><strong>Description:</strong> Display of student photography work.</p>
+                    </div>
+                    <div class="event-item">
+                        <h3>Guitar Workshop</h3>
+                        <p><strong>Date:</strong> November 20, 2025</p>
+                        <p><strong>Description:</strong> Beginner's guide to playing guitar.</p>
+                    </div>
+                    <div class="event-item">
+                        <h3>Annual Art Fest</h3>
+                        <p><strong>Date:</strong> December 10-12, 2025</p>
+                        <p><strong>Description:</strong> Showcase of student artwork and live painting.</p>
+                    </div>
+                </div>
+
+                <h2>Gallery</h2>
+                <div class="gallery">
+                    <img src="img/photo.jpg"
+                        alt="Photography Exhibition">
+                    <img src="img/art1.jpg" alt="Art Workshop">
+                    <img src="img/music.jpg" alt="Music Session">
+                    <img src="img/craft.jpg" alt="Craft Fair">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Same footer as technical.html -->
+</body>
+
+</html>
